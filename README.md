@@ -1,5 +1,31 @@
 # Zilliz-MCP-Server
 
+> [!WARNING]
+> **This repository is deprecated and archived.**
+>
+> `zilliz-mcp-server` is no longer actively maintained and will not receive new features, bug fixes, or security updates. Please migrate to **[zilliztech/zilliz-plugin](https://github.com/zilliztech/zilliz-plugin)**, which is powered by **[zilliz-cli](https://github.com/zilliztech/zilliz-cli)** and provides full Zilliz Cloud and Milvus agent capabilities across **Google Antigravity**, **Claude Code**, and **OpenAI Codex**.
+
+### Migration to `zilliz-plugin`
+
+- **Google Antigravity:**
+  ```bash
+  agy plugin install https://github.com/zilliztech/zilliz-plugin/tree/main/plugins/zilliz
+  ```
+- **Claude Code:**
+  ```bash
+  /plugin install zilliz --marketplace zilliztech/zilliz-plugin
+  ```
+- **OpenAI Codex:**
+  ```bash
+  codex plugin marketplace add zilliztech/zilliz-plugin
+  ```
+  Then open `/plugins` in Codex and install **zilliz** from the marketplace.
+- **Standalone CLI:** See [zilliztech/zilliz-cli](https://github.com/zilliztech/zilliz-cli).
+
+See [SECURITY.md](SECURITY.md) for the End-of-Life (EOL) security policy.
+
+---
+
 ## 1. Zilliz-MCP-Server Overview 
 Model Context Protocol (MCP) is a standardized framework that enables AI applications to securely connect to external data sources and tools in real-time. It acts as a universal interface between AI models and various systems, allowing AI assistants to access current information and perform actions beyond text generation.
 

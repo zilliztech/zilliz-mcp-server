@@ -1,46 +1,33 @@
 # Security Policy
 
+> [!WARNING]
+> **End of Life (EOL) — Out of Scope**
+>
+> This repository (`zilliztech/zilliz-mcp-server`) is **deprecated and archived**. It has been superseded by **[zilliztech/zilliz-plugin](https://github.com/zilliztech/zilliz-plugin)** and **[zilliztech/zilliz-cli](https://github.com/zilliztech/zilliz-cli)**.
+
 ## Supported Versions
 
-Security fixes are applied to the latest 1.0.x release. Please upgrade to the
-newest published version before reporting an issue.
+All versions of `zilliz-mcp-server` have reached **End of Life (EOL)** and are **no longer supported**.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 1.0.1+  | :white_check_mark: |
-| 1.0.0   | :x:                |
+| Version | Supported |
+| ------- | --------- |
+| All versions (`<= 1.0.1`) | :x: (End of Life / Archived) |
 
-## Reporting a Vulnerability
+## Out of Scope & Vulnerability Reports
 
-Please do **not** open a public GitHub issue for security problems.
+Because this repository is deprecated and archived:
 
-Report vulnerabilities privately through GitHub's private vulnerability
-reporting:
+- **No security fixes or patches** will be developed or released for `zilliz-mcp-server`.
+- **No new GitHub Security Advisories (GHSAs), CVEs, or security credits** will be issued for this repository.
+- Vulnerability reports targeting `zilliz-mcp-server` are considered **out of scope** and will not be triaged.
 
-- https://github.com/zilliztech/zilliz-mcp-server/security/advisories/new
+Private vulnerability reporting and Dependabot security updates are disabled on this repository.
 
-If you cannot use GitHub, email **support@zilliz.com** with a subject line
-starting with `[SECURITY]`.
+## Active Products
 
-Please include:
+If you are looking for the actively maintained Zilliz Cloud AI agent integration, please migrate to:
 
-- A description of the issue and the affected version or commit
-- Reproduction steps or a proof of concept
-- The potential impact
-- Any suggested fix or mitigation
+- **[zilliztech/zilliz-plugin](https://github.com/zilliztech/zilliz-plugin)** (for Google Antigravity, Claude Code, and OpenAI Codex)
+- **[zilliztech/zilliz-cli](https://github.com/zilliztech/zilliz-cli)**
 
-We will acknowledge your report as soon as possible and keep you informed of
-our progress. Once a fix is available, we will publish a GitHub Security
-Advisory and credit the reporter unless anonymity is requested.
-
-## Scope
-
-This policy covers the `zilliz-mcp-server` package and the code in this
-repository. Vulnerabilities in third-party dependencies should be reported to
-the respective upstream projects.
-
-## Safe Harbor
-
-We will not pursue legal action against researchers who make a good-faith
-effort to follow this policy, avoid privacy violations and service disruption,
-and give us reasonable time to remediate before public disclosure.
+To report a security issue affecting an **actively maintained** Zilliz Cloud service or product, please email **support@zilliz.com** with a subject line starting with `[SECURITY]`.
